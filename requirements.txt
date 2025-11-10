@@ -1,0 +1,8 @@
+requests
+python-dotenv
+openai
+dateparser
+typer
+pandas
+streamlit
+
